@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #2D5A27;
+  --color-primary-dark: #1E3D1A;
+  --color-secondary: #E6B325;
+  --color-secondary-dark: #C99B1D;
+  --color-accent: #E6B325;
+  --color-text-secondary: #5C4033;
+  --color-background: #FDFBF7;
+  
+  --font-title: 'Playfair Display', serif;
+  --font-body: 'Lato', sans-serif;
+  --font-slogan: 'Montserrat', sans-serif;
+
+  --radius-3xl: 2rem;
+}
+
+body {
+  background-color: var(--color-background);
+  font-family: var(--font-body);
+  color: #1a1a1a;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-title);
+}
+
+.slogan {
+  font-family: var(--font-slogan);
+}
+
+/* Glassmorphism Utilities */
+.glass {
+  background: rgba(253, 251, 247, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.glass-dark {
+  background: rgba(45, 90, 39, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Hide scrollbar for category navigation */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

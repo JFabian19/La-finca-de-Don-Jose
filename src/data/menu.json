@@ -1,0 +1,157 @@
+{
+  "informacion_restaurante": {
+    "nombre": "La Finca de Don José",
+    "eslogan": "Finca Agroturística",
+    "año_fundacion": "1997",
+    "telefono_whatsapp": "971 391 227",
+    "direccion": "Carretera Intiyacu - Ref. Frente al Grifo Intiyacu",
+    "notas_contacto": "Reservas y Delivery disponibles."
+  },
+  "menu": [
+    {
+      "categoria": "La Finca Parrilla",
+      "items": [
+        { "nombre": "Anticucho Simple", "descripcion": "(2 palitos, papa sancochada, choclo y ensalada)", "precio": 30.00 },
+        { "nombre": "Brocheta de Pollo Simple", "descripcion": "(2 brochetas, papa dorada, choclo y ensalada)", "precio": 30.00 },
+        { "nombre": "Cecina con Chorizo y Plátano Frito", "precio": 35.00 },
+        { "nombre": "Churrasco", "descripcion": "(Papa dorada y ensalada fresca)", "precio": 30.00 },
+        { "nombre": "Combo de la Finca", "descripcion": "(Anticucho, brocheta, chuleta o churrasco, cecina, chorizo, pollo, molleja, rachi y costilla)", "precio": 150.00 },
+        { "nombre": "Combo Parrillero", "descripcion": "(Anticucho, brocheta, costilla, papa dorada y gaseosa)", "precio": 45.00 },
+        { "nombre": "Combo Parrillero Regional", "descripcion": "(Molleja, rachi, chuleta, cecina, chorizo y ½ L de refresco)", "precio": 75.00 },
+        { "nombre": "Mollejita Parrillera", "descripcion": "(Papa sancochada, choclo y ensalada fresca)", "precio": 25.00 },
+        { "nombre": "Pollo a la Parrilla con Plátano Frito", "precio": 25.00 },
+        { "nombre": "Rachi Parrillero", "descripcion": "(Papa sancochada, salsa chimichurri y ensalada fresca)", "precio": 25.00 },
+        { "nombre": "Chuleta a la Parrilla", "descripcion": "(Papa dorada y ensalada fresca)", "precio": 30.00 }
+      ]
+    },
+    {
+      "categoria": "La Finca Marina",
+      "items": [
+        { "nombre": "Arroz Chaufa de Mariscos", "precio": 40.00 },
+        { "nombre": "Arroz con Mariscos", "precio": 40.00 },
+        { "nombre": "Causa Acevichada con Chicharrón de Pota", "precio": 28.00 },
+        { "nombre": "Ceviche Carretillero", "precio": 38.00 },
+        { "nombre": "Ceviche Mixto", "precio": 35.00 },
+        { "nombre": "Ceviche Simple", "precio": 27.00 },
+        { "nombre": "Chicharrón de Pescado", "descripcion": "(Con yuca frita y salsa de cebolla)", "precio": 30.00 },
+        { "nombre": "Chicharrón de Pota", "descripcion": "(Con yuca frita y salsa de cebolla)", "precio": 30.00 },
+        { "nombre": "Dúo Marino", "descripcion": "(Ceviche, chicharrón de pescado o arroz con mariscos)", "precio": 35.00 },
+        { "nombre": "Fuente Marina", "descripcion": "(Ceviche mixto para 3 personas)", "precio": 100.00 },
+        { "nombre": "Jalea de Pescado", "precio": 40.00 },
+        { "nombre": "Leche de Tigre con Chicharrón de Pota", "precio": 26.00 },
+        { "nombre": "Parihuela", "precio": 40.00 },
+        { "nombre": "Ronda Marina", "descripcion": "(Ceviche, chicharrón de pescado, arroz chaufa de mariscos, arroz con mariscos y causa)", "precio": 80.00 },
+        { "nombre": "Sudado de Pescado", "precio": 40.00 },
+        { "nombre": "Trío Marino", "descripcion": "(Ceviche, chicharrón de pescado y arroz con mariscos)", "precio": 45.00 }
+      ]
+    },
+    {
+      "categoria": "La Finca Alitas",
+      "items": [
+        { "nombre": "Alitas a la BBQ", "precio": 25.00 },
+        { "nombre": "Alitas Crispy", "precio": 25.00 },
+        { "nombre": "Alitas Acevichadas", "precio": 25.00 },
+        { "nombre": "Alitas Charapita", "precio": 25.00 }
+      ]
+    },
+    {
+      "categoria": "La Finca Chatarrita",
+      "items": [
+        { "nombre": "Arroz Chaufa Regional", "precio": 28.00 },
+        { "nombre": "Chaufa Papa", "descripcion": "(Arroz chaufa con papas fritas crocantes)", "precio": 18.00 },
+        { "nombre": "Costilla BBQ con Arroz Chaufa y Papa Frita", "precio": 35.00 },
+        { "nombre": "Costillas Clásicas Ahumadas", "descripcion": "(Con guarnición al gusto)", "precio": 30.00 },
+        { "nombre": "Pollo Broaster 1/8", "descripcion": "(Con arroz chaufa y papa frita)", "precio": 18.00 },
+        { "nombre": "Pollo Broaster 1/4", "descripcion": "(Con arroz chaufa y papa frita)", "precio": 25.00 },
+        { "nombre": "Salchipapa Clásica", "precio": 20.00 },
+        { "nombre": "Salchipapa de la Finca", "descripcion": "(Trozos de pollo, papa frita y hot dog)", "precio": 30.00 }
+      ]
+    },
+    {
+      "categoria": "La Finca Saltados",
+      "items": [
+        { "nombre": "Lomo Fino de Res", "precio": 40.00 },
+        { "nombre": "Lomo Fino de Res a lo Pobre", "precio": 40.00 },
+        { "nombre": "Pollo Saltado a lo Pobre", "precio": 30.00 },
+        { "nombre": "Pollo Saltado", "precio": 35.00 }
+      ]
+    },
+    {
+      "categoria": "Guarniciones",
+      "items": [
+        { "nombre": "Arroz Blanco", "precio": 5.00 },
+        { "nombre": "Papa Frita", "precio": 5.00 },
+        { "nombre": "Papas Doradas", "precio": 5.00 },
+        { "nombre": "Patacones", "precio": 8.00 },
+        { "nombre": "Plátano Frito", "precio": 5.00 },
+        { "nombre": "Yuca Frita", "precio": 5.00 },
+        { "nombre": "Yuca Sancochada", "precio": 5.00 }
+      ]
+    },
+    {
+      "categoria": "Bebidas",
+      "items": [
+        { "nombre": "Agua", "precio": 3.00 },
+        { "nombre": "Coca-Cola", "precio": 5.00 },
+        { "nombre": "Inca Kola", "precio": 5.00 },
+        { "nombre": "Limonada Frozen 1 L", "precio": 16.00 },
+        { "nombre": "Maracuyá Frozen 1 L", "precio": 16.00 },
+        { "nombre": "Refresco 1 L", "precio": 12.00 }
+      ]
+    },
+    {
+      "categoria": "Cervezas",
+      "items": [
+        { "nombre": "Cerveza Negra", "precio": 12.00 },
+        { "nombre": "Cristal", "precio": 10.00 },
+        { "nombre": "Cusqueña de Trigo", "precio": 12.00 },
+        { "nombre": "Pilsen Personal", "precio": 7.00 },
+        { "nombre": "Pilsen Grande", "precio": 10.00 }
+      ]
+    },
+    {
+      "categoria": "La Finca Calientes",
+      "items": [
+        { "nombre": "Capuccino", "precio": 8.00 },
+        { "nombre": "Chocolate Orgánico", "precio": 8.00 },
+        { "nombre": "Macaccino", "precio": 8.00 }
+      ]
+    },
+    {
+      "categoria": "Frappés y Helados",
+      "items": [
+        { "nombre": "Copa de Helado", "precio": 10.00 },
+        { "nombre": "Copa de Helado con Durazno", "precio": 15.00 },
+        { "nombre": "Frappé de Avellana", "precio": 14.00 },
+        { "nombre": "Frappé de Monsterchip", "precio": 14.00 },
+        { "nombre": "Frappé de Oreo", "precio": 14.00 },
+        { "nombre": "Frappé de Mora", "precio": 14.00 }
+      ]
+    },
+    {
+      "categoria": "La Finca Tragos",
+      "promocion": "2 Tragos x S/30.00",
+      "items": [
+        { "nombre": "Aperol", "precio": 17.00 },
+        { "nombre": "Maracuyá Sour", "precio": 16.00 },
+        { "nombre": "Cartavio en las Rocas", "precio": 16.00 },
+        { "nombre": "Chilcano de Maracuyá", "precio": 16.00 },
+        { "nombre": "Chilcano de Pisco", "precio": 16.00 },
+        { "nombre": "Mojito", "precio": 17.00 },
+        { "nombre": "Pisco Sour", "precio": 25.00 },
+        { "nombre": "Cuba Libre", "precio": 15.00 },
+        { "nombre": "Botella de Vino", "precio": 35.00 },
+        { "nombre": "Copa de Vino", "precio": 12.00 }
+      ]
+    },
+    {
+      "categoria": "Tés Artesanales",
+      "items": [
+        { "nombre": "Digestivo", "precio": 8.00 },
+        { "nombre": "Energizante", "precio": 8.00 },
+        { "nombre": "Frutos Rojos", "precio": 8.00 },
+        { "nombre": "Té de Chocolate", "precio": 8.00 }
+      ]
+    }
+  ]
+}
