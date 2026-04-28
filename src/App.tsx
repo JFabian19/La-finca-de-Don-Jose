@@ -151,6 +151,11 @@ function App() {
             </motion.div>
           </div>
 
+          {/* Banner */}
+          <div className="w-full overflow-hidden">
+            <img src="/banner.png" alt="Banner La Finca" className="w-full h-auto object-cover" />
+          </div>
+
           {/* Category Navigation */}
           <div className="py-3 px-4 overflow-x-auto no-scrollbar border-b border-gray-100">
             <div className="flex gap-2">
